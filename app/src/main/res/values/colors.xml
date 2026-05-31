@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary: Soft Purple -->
+    <color name="primary">#6750A4</color>
+    <color name="primary_container">#EADDFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#21005E</color>
+
+    <!-- Secondary: Warm Gray -->
+    <color name="secondary">#625B71</color>
+    <color name="secondary_container">#E8DEF8</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Tertiary: Teal -->
+    <color name="tertiary">#7D5260</color>
+    <color name="tertiary_container">#FFD8E4</color>
+
+    <!-- Surface colors -->
+    <color name="surface">#FFFBFE</color>
+    <color name="surface_variant">#E7E0EC</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+
+    <!-- Outline -->
+    <color name="outline">#79747E</color>
+    <color name="outline_variant">#CAC4D0</color>
+
+    <!-- Note card colors (pastel palette) -->
+    <color name="note_card_default">#F8F5FF</color>
+    <color name="note_card_pink">#FFF0F5</color>
+    <color name="note_card_blue">#F0F8FF</color>
+    <color name="note_card_green">#F0FFF4</color>
+    <color name="note_card_yellow">#FFFEF0</color>
+    <color name="note_card_orange">#FFF8F0</color>
+    <color name="note_card_cyan">#F0FFFF</color>
+    <color name="note_card_lavender">#F5F0FF</color>
+
+    <!-- Tag colors -->
+    <color name="tag_red">#EF4444</color>
+    <color name="tag_orange">#F97316</color>
+    <color name="tag_amber">#F59E0B</color>
+    <color name="tag_green">#22C55E</color>
+    <color name="tag_teal">#14B8A6</color>
+    <color name="tag_blue">#3B82F6</color>
+    <color name="tag_indigo">#6366F1</color>
+    <color name="tag_purple">#A855F7</color>
+    <color name="tag_pink">#EC4899</color>
+
+    <!-- Status colors -->
+    <color name="success">#22C55E</color>
+    <color name="warning">#F59E0B</color>
+    <color name="error">#EF4444</color>
+    <color name="info">#3B82F6</color>
+
+    <!-- Basic -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Overlay -->
+    <color name="scrim_light">#80FFFFFF</color>
+    <color name="scrim_dark">#80000000</color>
+
+    <!-- Splash -->
+    <color name="splash_background">#FFFBFE</color>
+    <color name="splash_icon_tint">#6750A4</color>
+
+    <!-- Divider -->
+    <color name="divider">#1A000000</color>
+
+    <!-- Shimmer -->
+    <color name="shimmer_base">#E0E0E0</color>
+    <color name="shimmer_highlight">#F5F5F5</color>
+</resources>

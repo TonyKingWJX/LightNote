@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_all_notes"
+            android:icon="@drawable/ic_note"
+            android:title="@string/all_notes"
+            android:checked="true" />
+        <item
+            android:id="@+id/nav_favorites"
+            android:icon="@drawable/ic_favorite"
+            android:title="@string/favorites" />
+        <item
+            android:id="@+id/nav_tags"
+            android:icon="@drawable/ic_tag"
+            android:title="@string/manage_tags" />
+    </group>
+
+    <item android:title="">
+        <menu>
+            <item
+                android:id="@+id/nav_grid_view"
+                android:icon="@drawable/ic_grid"
+                android:title="@string/grid_view" />
+            <item
+                android:id="@+id/nav_sort"
+                android:icon="@drawable/ic_sort"
+                android:title="@string/sort_by_date" />
+        </menu>
+    </item>
+
+    <group>
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/settings" />
+    </group>
+
+</menu>

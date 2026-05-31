@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 便签主体（白色圆角矩形） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,16 L74,16 Q78,16 78,20 L78,88 Q78,92 74,92 L26,92 Q22,92 22,88 L22,20 Q22,16 26,16 Z" />
+    <!-- 右上角折角 -->
+    <path
+        android:fillColor="#E8DEF8"
+        android:pathData="M68,16 L78,16 L78,26 Z" />
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M68,16 L78,26 L68,26 Z" />
+    <!-- 紫色圆点（装饰） -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M36,34a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <!-- 文字行 -->
+    <path
+        android:fillColor="#E7E0EC"
+        android:pathData="M48,32h22v3.5H48z" />
+    <path
+        android:fillColor="#E7E0EC"
+        android:pathData="M32,46h38v3.5H32z" />
+    <path
+        android:fillColor="#E7E0EC"
+        android:pathData="M32,56h32v3.5H32z" />
+    <path
+        android:fillColor="#E7E0EC"
+        android:pathData="M32,66h36v3.5H32z" />
+    <path
+        android:fillColor="#E7E0EC"
+        android:pathData="M32,76h24v3.5H32z" />
+    <!-- 底部紫色装饰条 -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M26,86h56v6H26z" />
+</vector>

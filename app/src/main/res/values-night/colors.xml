@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Primary -->
+    <color name="primary">#D0BCFF</color>
+    <color name="primary_container">#4F378B</color>
+    <color name="on_primary">#381E72</color>
+    <color name="on_primary_container">#EADDFF</color>
+
+    <!-- Dark Secondary -->
+    <color name="secondary">#CCC2DC</color>
+    <color name="secondary_container">#4A4458</color>
+    <color name="on_secondary">#332D41</color>
+
+    <!-- Dark Tertiary -->
+    <color name="tertiary">#EFB8C8</color>
+    <color name="tertiary_container">#633B48</color>
+
+    <!-- Dark Surface -->
+    <color name="surface">#1C1B1F</color>
+    <color name="surface_variant">#49454F</color>
+    <color name="on_surface">#E6E1E5</color>
+    <color name="on_surface_variant">#CAC4D0</color>
+
+    <!-- Dark Outline -->
+    <color name="outline">#938F99</color>
+    <color name="outline_variant">#49454F</color>
+
+    <!-- Dark Note card colors -->
+    <color name="note_card_default">#2B2250</color>
+    <color name="note_card_pink">#401525</color>
+    <color name="note_card_blue">#0F2847</color>
+    <color name="note_card_green">#0F3018</color>
+    <color name="note_card_yellow">#332E0F</color>
+    <color name="note_card_orange">#33220F</color>
+    <color name="note_card_cyan">#0F3333</color>
+    <color name="note_card_lavender">#251F40</color>
+
+    <!-- Splash Dark -->
+    <color name="splash_background">#1C1B1F</color>
+    <color name="splash_icon_tint">#D0BCFF</color>
+</resources>
